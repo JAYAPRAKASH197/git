@@ -14,7 +14,6 @@ function greet(name){
     console.log("Hello " + name);
 }
 
-greet("sohan");
-greet("Rakhi");
-
+greet("Prakash");
+greet("Ganesh");
                                                                                                                                                                        
